@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "evaluation.h": "c",
+        "shell.h": "c",
+        "signal.h": "c",
+        "unistd.h": "c"
+    }
+}
